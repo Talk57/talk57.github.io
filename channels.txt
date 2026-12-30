@@ -1,0 +1,159 @@
+# Edit this file to add, remove or reorder channels. One per line:
+#   Group | Name shown on the TV | name(s) to look up in iptv-org, separated by ; | fixed address(es), separated by spaces
+# Fixed addresses are tried first. Lines starting with # are ignored.
+
+Boston | Boston 25 News (FOX 25) | Fox 25 Boston MA (WFXT) | https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
+Boston | Boston 25 News - backup | | https://amg00327-coxmediagroup-wfxtbreakingnews-vizious-bu33h.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wfxtbreakingnews-vizious/playlist.m3u8
+Boston | WBZ - CBS News Boston | CBS News Boston | https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
+Boston | NBC10 Boston News | | https://d2kowtvrzzi7ps.cloudfront.net/11602/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a
+Boston | WCVB NewsCenter 5 | | https://content.uplynk.com/channel/3719fbe806494e78a8ffdd0346d9c49a.m3u8
+
+News | ABC News Live | ABC News Live | https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+News | CBS News 24/7 | CBS News 24/7 | https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+News | NBC News NOW | NBC News NOW | https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
+News | LiveNOW from FOX | LiveNOW from FOX | https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+News | Scripps News | Scripps News | https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
+News | USA Today | USA Today; USA Today News
+News | Bloomberg TV | Bloomberg TV+ | https://bloomberg.com/media-manifest/streams/us.m3u8
+News | Yahoo Finance | Yahoo Finance; Yahoo! Finance
+News | Cheddar News | Cheddar News
+News | CNN Headlines | CNN Headlines
+News | Reuters | Reuters 60; Reuters Now
+News | BBC News | BBC News
+News | TODAY All Day | TODAY All Day
+News | Dateline 24/7 | Dateline 24/7
+News | ABC 20/20 | ABC 20/20
+
+Weather | FOX Weather | FOX Weather | https://247wlive.foxweather.com/stream/index.m3u8
+Weather | AccuWeather NOW | AccuWeather NOW; AccuWeather Now
+Weather | WeatherNation | WeatherNation
+
+Sports | FOX Sports (free channel) | FOX Sports; Fox Sports
+Sports | NBC Sports NOW | NBC Sports NOW; NBC Sports
+Sports | NFL Channel | NFL Channel
+Sports | MLB Channel | MLB Channel
+Sports | NASCAR Channel | NASCAR Channel
+Sports | PGA Tour | PGA Tour
+Sports | GolfPass | GolfPass
+Sports | Tennis Channel 2 | Tennis Channel 2; T2 Tennis Channel
+Sports | Pickleball TV | Pickleball TV; PickleballTV
+Sports | ACC Digital Network | ACC Digital Network; ACCDN
+Sports | Big 12 Studios | Big 12 Studios
+Sports | beIN Sports XTRA | BeIN Sports XTRA; beIN SPORTS XTRA
+Sports | FIFA+ | FIFA+
+Sports | FloHockey 24/7 | FloHockey 24/7
+Sports | Women's Sports Network | Women's Sports Network
+Sports | Yahoo Sports Network | Yahoo! Sports Network
+Sports | Red Bull TV | Red Bull TV
+Sports | Outside TV | Outside TV
+Sports | Waypoint TV | Waypoint TV; WaypointTV
+Sports | Bowling TV | Bowling TV
+
+Movies | Hallmark Movies & More | Hallmark Movies & More
+Movies | Lifetime Movie Favorites | Lifetime Movie Favorites
+Movies | MovieSphere | MovieSphere
+Movies | Miramax Channel | Miramax Channel
+Movies | Free Movie Network | Free Movie Network
+Movies | 24 Hour Free Movies | 24 Hour Free Movies
+Movies | Gravitas Movies | Gravitas Movies
+Movies | MyTime Movie Network | MyTime Movie Network
+Movies | Cinevault Classics | Cinevault Classics
+Movies | Cinevault 80s | Cinevault 80s
+Movies | Cinevault Westerns | Cinevault Westerns
+Movies | FilmRise Westerns | FilmRise Westerns
+Movies | Universal Westerns | Universal Westerns
+Movies | Universal Action | Universal Action
+Movies | Universal Monsters | Universal Monsters
+
+TV Shows | Little House on the Prairie | Little House on the Prairie
+TV Shows | Murder She Wrote | Murder She Wrote
+TV Shows | Heartland | Heartland
+TV Shows | Leave It to Beaver | Leave It to Beaver
+TV Shows | Lassie | Lassie
+TV Shows | The Lone Ranger | The Lone Ranger
+TV Shows | Alfred Hitchcock Presents | Alfred Hitchcock Presents
+TV Shows | House | House
+TV Shows | Nash Bridges | Nash Bridges; Nash Bridges Channel
+TV Shows | Midsomer Murders | Midsomer Murders
+TV Shows | Murdoch Mysteries | Murdoch Mysteries
+TV Shows | BritBox Mysteries | BritBox Mysteries
+TV Shows | Doctor Who Classic | BBC Doctor Who Classic; Doctor Who Classic
+TV Shows | Unsolved Mysteries | Unsolved Mysteries
+TV Shows | Forensic Files | Forensic Files
+TV Shows | Mystery Science Theater 3000 | Mystery Science Theater 3000; MST3K
+TV Shows | ION | ION
+TV Shows | ION Plus | ION Plus
+TV Shows | Grit Xtra | Grit XTRA; Grit Xtra
+
+Comedy & Games | Carol Burnett Show | The Carol Burnett Show
+Comedy & Games | Johnny Carson TV | Johnny Carson TV
+Comedy & Games | The Three Stooges+ | The Three Stooges+
+Comedy & Games | America's Funniest Home Videos | America's Funniest Home Videos; AFV; AFV with Alfonso Ribeiro
+Comedy & Games | Dry Bar Comedy | Dry Bar Comedy
+Comedy & Games | Mr. Bean Animated | Mr. Bean Animated
+Comedy & Games | America's Got Talent | America's Got Talent
+Comedy & Games | American Ninja Warrior | American Ninja Warrior
+Comedy & Games | Buzzr | Buzzr
+Comedy & Games | The Price Is Right | The Price is Right: The Barker Era; The Price Is Right: The Barker Era
+Comedy & Games | Let's Make a Deal Classic | Let's Make A Deal Classic
+Comedy & Games | Classic Family Feud | Classic Family Feud; Family Feud Classic
+Comedy & Games | Supermarket Sweep | Supermarket Sweep
+Comedy & Games | Game Show Central | Game Show Central
+
+Home & Food | This Old House | This Old House
+Home & Food | This Old House Makers | This Old House Makers
+Home & Food | America's Test Kitchen | America's Test Kitchen
+Home & Food | Cook's Country | Cook's Country Channel
+Home & Food | PBS Food | PBS Food
+Home & Food | Food Network: Home Cooking | Food Network: Home Cooking
+Home & Food | Great British Baking Channel | The Great British Baking Channel
+Home & Food | Martha Stewart | The Martha Stewart Channel
+Home & Food | Emeril Lagasse | The Emeril Lagasse Channel; Emeril Lagasse Channel
+Home & Food | Jamie Oliver | The Jamie Oliver Channel; Jamie Oliver
+Home & Food | Tastemade | Tastemade
+Home & Food | Epic Gardening TV | Epic Gardening TV
+Home & Food | Gardening with Monty Don | Gardening with Monty Don
+Home & Food | Family Handyman | At Home with Family Handyman
+Home & Food | The Bob Ross Channel | The Bob Ross Channel
+Home & Food | BBC Home & Garden | BBC Home & Garden
+Home & Food | Tiny House Nation | Tiny House Nation
+
+History & Nature | PBS Antiques Roadshow | Antiques Roadshow PBS; PBS Antiques Roadshow
+History & Nature | Antiques Roadshow UK | BBC Antiques Roadshow UK; Antiques Roadshow UK
+History & Nature | PBS Nature | PBS Nature
+History & Nature | PBS Retro | PBS Retro
+History & Nature | PBS Travel | PBS Travel
+History & Nature | PBS Genealogy | PBS Genealogy
+History & Nature | BBC Earth | BBC Earth
+History & Nature | BBC Top Gear | BBC Top Gear; Top Gear
+History & Nature | Love Nature | Love Nature
+History & Nature | WildEarth | WildEarth
+History & Nature | Real Wild | Real Wild
+History & Nature | History Hit | History Hit
+History & Nature | History & Warfare Now | History & Warfare Now; History & Warfare
+History & Nature | Modern Marvels | History Channel: Modern Marvels; Modern Marvels Presented by History
+History & Nature | Pawn Stars | Pawn Stars
+History & Nature | American Pickers | American Pickers by History
+History & Nature | Oak Island | The Curse of Oak Island
+History & Nature | Ancient Aliens | Ancient Aliens
+History & Nature | Ice Road Truckers | Ice Road Truckers; History Channel: Ice Road Truckers
+History & Nature | Wicked Tuna | Wicked Tuna
+History & Nature | TED | TED
+
+Kids | Sesame Street | Sesame Street
+Kids | HappyKids | HappyKids
+Kids | Kidoodle.TV | Kidoodle.TV
+Kids | Moonbug Kids | Moonbug Kids; Moonbug
+Kids | Super Simple Songs | Super Simple Songs
+Kids | The LEGO Channel | The LEGO Channel
+Kids | Pokémon | Pokémon
+
+Music | Vevo Pop | Vevo Pop
+Music | Vevo Country | Vevo Country
+Music | Vevo '70s | Vevo '70s
+Music | Vevo '80s | Vevo '80s
+Music | Vevo '90s | Vevo '90s
+Music | Vevo Retro Rock | Vevo Retro Rock
+
+Armenian | USArmenia TV | | http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8
+Armenian | Yerkir Media | | https://www.yerkirmedia.am/yerkirmedia/live.m3u8 http://www.yerkirmedia.am/yerkirmedia/live.m3u8
