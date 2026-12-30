@@ -1,11 +1,11 @@
-#EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-name="Boston 25 News (FOX 25)" group-title="Boston",Boston 25 News (FOX 25)
+#EXTM3U url-tvg="https://talk57.github.io/epg.xml" x-tvg-url="https://talk57.github.io/epg.xml"
+#EXTINF:-1 tvg-id="boston-25-news-fox-25" tvg-chno="1" tvg-name="Boston 25 News (FOX 25)" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/bf6c0073422758408e9336eaefbf77db/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1789688131683_wfxt_roku_logo_hud_center.png" group-title="Boston",Boston 25 News (FOX 25)
 https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
-#EXTINF:-1 tvg-chno="2" tvg-name="Boston 25 News - backup" group-title="Boston",Boston 25 News - backup
+#EXTINF:-1 tvg-id="" tvg-chno="2" tvg-name="Boston 25 News - backup" group-title="Boston",Boston 25 News - backup
 https://amg00327-coxmediagroup-wfxtbreakingnews-vizious-bu33h.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wfxtbreakingnews-vizious/playlist.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-name="WBZ - CBS News Boston" group-title="Boston",WBZ - CBS News Boston
+#EXTINF:-1 tvg-id="wbz-cbs-news-boston" tvg-chno="3" tvg-name="WBZ - CBS News Boston" group-title="Boston",WBZ - CBS News Boston
 https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-name="NBC10 Boston News" group-title="Boston",NBC10 Boston News
+#EXTINF:-1 tvg-id="nbc10-boston-news" tvg-chno="4" tvg-name="NBC10 Boston News" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5ff5d4ad0db2591994479ff4c7573b26/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1717427425694_Roku_Channel_Logos_NBCBostonNews_260x147.png" group-title="Boston",NBC10 Boston News
 https://d2kowtvrzzi7ps.cloudfront.net/11602/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a
-#EXTINF:-1 tvg-chno="5" tvg-name="WCVB NewsCenter 5" group-title="Boston",WCVB NewsCenter 5
+#EXTINF:-1 tvg-id="" tvg-chno="5" tvg-name="WCVB NewsCenter 5" group-title="Boston",WCVB NewsCenter 5
 https://content.uplynk.com/channel/3719fbe806494e78a8ffdd0346d9c49a.m3u8

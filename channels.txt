@@ -1,5 +1,5 @@
 # Edit this file to add, remove or reorder channels. One per line:
-#   Group | Name shown on the TV | name(s) to look up in iptv-org, separated by ; | fixed address(es), separated by spaces
+#   Group | Name shown on the TV | name(s) to look up in iptv-org, separated by ; | fixed address(es), separated by spaces | name(s) in the TV guide, if different
 # Fixed addresses are tried first. Lines starting with # are ignored.
 
 Boston | Boston 25 News (FOX 25) | Fox 25 Boston MA (WFXT) | https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
@@ -7,6 +7,36 @@ Boston | Boston 25 News - backup | | https://amg00327-coxmediagroup-wfxtbreaking
 Boston | WBZ - CBS News Boston | CBS News Boston | https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
 Boston | NBC10 Boston News | | https://d2kowtvrzzi7ps.cloudfront.net/11602/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a
 Boston | WCVB NewsCenter 5 | | https://content.uplynk.com/channel/3719fbe806494e78a8ffdd0346d9c49a.m3u8
+
+Drama & Reality | ION (SVU + Chicago Fire) | ION
+Drama & Reality | Law & Order | | https://jmp2.uk/plu-68758038552299d2b08162e3.m3u8
+Drama & Reality | Criminal Minds | | https://jmp2.uk/plu-65653817c917a5000844bc30.m3u8
+Drama & Reality | ION Mystery | ION Mystery
+Drama & Reality | ION Plus | ION Plus
+Drama & Reality | CW Gold | CW Gold
+Drama & Reality | CW Forever | CW FOREVER
+Drama & Reality | Dawson's Creek | Dawson's Creek & Party of Five
+Drama & Reality | Degrassi | Degrassi
+Drama & Reality | Heartland | Heartland
+Drama & Reality | Designated Survivor | Designated Survivor
+Drama & Reality | Stories by AMC | Stories by AMC
+Drama & Reality | Lifetime Movies: Love & Drama | Lifetime Movies: Love & Drama; Lifetime Movies Love & Drama
+Drama & Reality | Will & Grace (NBC Comedy Vault) | NBC Comedy Vault | | NBC Comedy Vault
+Drama & Reality | Hit Sitcoms | WBTV: Hit Sitcoms
+Drama & Reality | The Conners | The Conners
+Drama & Reality | Real Housewives Vault | Real Housewives Vault
+Drama & Reality | Bravo Vault | Bravo Vault
+Drama & Reality | World of Love Island | World of Love Island
+Drama & Reality | Project Runway | Project Runway
+Drama & Reality | Dance Moms | Lifetime: Dance Moms; Dance Moms
+Drama & Reality | Say Yes to the Dress | WBTV: Say Yes to the Dress
+Drama & Reality | Hell's Kitchen | Hell's Kitchen
+Drama & Reality | Kitchen Nightmares | Kitchen Nightmares
+Drama & Reality | The First 48 | A&E: The First 48; The First 48
+Drama & Reality | Cold Case Files | A&E: Cold Case Files; Cold Case Files
+Drama & Reality | Forensic Files | Forensic Files
+Drama & Reality | Dateline 24/7 | Dateline 24/7
+Drama & Reality | ABC 20/20 | ABC 20/20
 
 News | ABC News Live | ABC News Live | https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
 News | CBS News 24/7 | CBS News 24/7 | https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
@@ -21,8 +51,6 @@ News | CNN Headlines | CNN Headlines
 News | Reuters | Reuters 60; Reuters Now
 News | BBC News | BBC News
 News | TODAY All Day | TODAY All Day
-News | Dateline 24/7 | Dateline 24/7
-News | ABC 20/20 | ABC 20/20
 
 Weather | FOX Weather | FOX Weather | https://247wlive.foxweather.com/stream/index.m3u8
 Weather | AccuWeather NOW | AccuWeather NOW; AccuWeather Now
@@ -50,7 +78,7 @@ Sports | Waypoint TV | Waypoint TV; WaypointTV
 Sports | Bowling TV | Bowling TV
 
 Movies | Hallmark Movies & More | Hallmark Movies & More
-Movies | Lifetime Movie Favorites | Lifetime Movie Favorites
+Movies | Lifetime Movie Favorites | Lifetime Movie Favorites | | Lifetime Holiday Movie Favorites; Lifetime Movie Favorites
 Movies | MovieSphere | MovieSphere
 Movies | Miramax Channel | Miramax Channel
 Movies | Free Movie Network | Free Movie Network
@@ -67,7 +95,6 @@ Movies | Universal Monsters | Universal Monsters
 
 TV Shows | Little House on the Prairie | Little House on the Prairie
 TV Shows | Murder She Wrote | Murder She Wrote
-TV Shows | Heartland | Heartland
 TV Shows | Leave It to Beaver | Leave It to Beaver
 TV Shows | Lassie | Lassie
 TV Shows | The Lone Ranger | The Lone Ranger
@@ -79,10 +106,7 @@ TV Shows | Murdoch Mysteries | Murdoch Mysteries
 TV Shows | BritBox Mysteries | BritBox Mysteries
 TV Shows | Doctor Who Classic | BBC Doctor Who Classic; Doctor Who Classic
 TV Shows | Unsolved Mysteries | Unsolved Mysteries
-TV Shows | Forensic Files | Forensic Files
 TV Shows | Mystery Science Theater 3000 | Mystery Science Theater 3000; MST3K
-TV Shows | ION | ION
-TV Shows | ION Plus | ION Plus
 TV Shows | Grit Xtra | Grit XTRA; Grit Xtra
 
 Comedy & Games | Carol Burnett Show | The Carol Burnett Show
