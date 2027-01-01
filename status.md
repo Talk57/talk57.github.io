@@ -1,4 +1,4 @@
-Last checked 2026-12-31: 159 of 167 channels playing, 160 listed.
+Last checked 2027-01-01: 159 of 167 channels playing, 160 listed.
 
 Not responding: WCVB NewsCenter 5, Dateline 24/7, TODAY All Day, TED, Kidoodle.TV, Vevo Pop, Vevo '70s, Vevo Retro Rock
 
